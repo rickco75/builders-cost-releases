@@ -1,0 +1,32 @@
+name: Refresh construction benchmarks
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-benchmark-feed
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test report extraction
+        run: python3 -m unittest discover -s benchmarks -p 'test_*.py'
+      - name: Compare each configured report with the published edition
+        id: refresh
+        continue-on-error: true
+        run: python3 benchmarks/refresh.py
+      - name: Publish changed regions
+        run: |
+          if ! git diff --quiet -- benchmarks/current.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add benchmarks/current.json
+            git commit -m "Update construction benchmark edition"
+            git push
+          fi
+      - name: Report unavailable or unrecognized sources
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

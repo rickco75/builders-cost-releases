@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "southeast": {
+    "revision": 1, "asOf": "2026",
+    "source": "2026 Custom Home Building Cost per Sq. Ft. · supplied planning guide",
+    "url": null,
+    "basic": { "low": 175, "high": 235, "plus": false },
+    "midRange": { "low": 235, "high": 330, "plus": false },
+    "luxury": { "low": 350, "high": 500, "plus": true }
+  },
+  "national": {
+    "revision": 1, "asOf": "2026",
+    "source": "2026 Custom Home Building Cost per Sq. Ft. · supplied planning guide",
+    "url": null,
+    "basic": { "low": 200, "high": 250, "plus": false },
+    "midRange": { "low": 280, "high": 400, "plus": false },
+    "luxury": { "low": 400, "high": 550, "plus": true }
+  }
+}
