@@ -4,16 +4,15 @@
 
 | Windows | Mac |
 | :--- | :--- |
-| **[Download for Windows (.exe)](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.8/Builders-Cost-Windows-x64-1.4.8.exe)** | **[Download for Mac (.pkg)](https://github.com/rickco75/builders-cost-releases/releases/latest/download/Builders-Cost.pkg)** |
+| **[Download for Windows (.exe)](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.9/Builders-Cost-Windows-x64-1.4.9.exe)** | **[Download for Mac (.pkg)](https://github.com/rickco75/builders-cost-releases/releases/latest/download/Builders-Cost.pkg)** |
 | Windows 11 · x64 | macOS · Apple silicon (M-series) |
-| [Windows release notes](https://github.com/rickco75/builders-cost-releases/releases/tag/windows-v1.4.8) · [SHA-256 checksum](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.8/SHA256SUMS.txt) | [Mac release notes](https://github.com/rickco75/builders-cost-releases/releases/latest) |
+| [Windows release notes](https://github.com/rickco75/builders-cost-releases/releases/tag/windows-v1.4.9) · [SHA-256 checksum](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.9/SHA256SUMS.txt) | [Mac release notes](https://github.com/rickco75/builders-cost-releases/releases/latest) |
 
-### What's new in 1.4.8
+### What's new in 1.4.9
 
-- Start an estimate at **$0** or choose the populated workbook template.
-- Review and apply a **Quick Calc** estimate to your construction budget.
-- See **materials and labor separately** in Repair, Remodel, and Addition totals.
-- Give the printed estimate a project-specific heading. After exporting a PDF, open its folder directly in **Finder** or **File Explorer**.
+- Open **Take a tour** below **Settings** in the sidebar. Choose **New Home** or **Repair / Remodel / Addition**, then follow the sample estimate or jump directly to a topic.
+- Try **What’s new** for a short walkthrough of recent features, including transferring a Quick Calc estimate and finding an exported PDF.
+- Choose **Finish tour** or **Exit tour** to return to the same estimate, tab, and scroll position with your edits intact.
 
 ### Getting started
 
@@ -23,4 +22,4 @@
 
 **Working offline?** Your license is perpetual. After a successful license check, you can work offline for up to 30 days. Reconnect to refresh your access.
 
-> **Windows installation** · Version 1.4.8 is unsigned. Windows may display **Unknown publisher** or a SmartScreen prompt. Some managed work PCs require approval from IT.
+> **Windows installation** · Version 1.4.9 is unsigned. Windows may display **Unknown publisher** or a SmartScreen prompt. Some managed work PCs require approval from IT.
