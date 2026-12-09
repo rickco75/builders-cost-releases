@@ -4,9 +4,9 @@
 
 | Windows | Mac |
 | :--- | :--- |
-| **[Download for Windows (.exe)](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.9/Builders-Cost-Windows-x64-1.4.9.exe)** | **[Download for Mac (.pkg)](https://github.com/rickco75/builders-cost-releases/releases/latest/download/Builders-Cost.pkg)** |
+| **[Download for Windows (.exe)](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.10/Builders-Cost-Windows-x64-1.4.10.exe)** | **[Download for Mac (.pkg)](https://github.com/rickco75/builders-cost-releases/releases/latest/download/Builders-Cost.pkg)** |
 | Windows 11 · x64 | macOS · Apple silicon (M-series) |
-| [Windows release notes](https://github.com/rickco75/builders-cost-releases/releases/tag/windows-v1.4.9) · [SHA-256 checksum](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.9/SHA256SUMS.txt) | [Mac release notes](https://github.com/rickco75/builders-cost-releases/releases/latest) |
+| [Windows release notes](https://github.com/rickco75/builders-cost-releases/releases/tag/windows-v1.4.10) · [SHA-256 checksum](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.10/SHA256SUMS.txt) | [Mac release notes](https://github.com/rickco75/builders-cost-releases/releases/latest) |
 
 ### What's new in 1.4.9
 

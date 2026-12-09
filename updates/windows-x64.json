@@ -1,0 +1,9 @@
+{
+  "version": "1.4.10",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.10/Builders-Cost-Windows-x64-1.4.10.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUS9ESUg4QjZxWmhRYnRJdkNmeHpSWWd0UlJ5Z1NlN09sWllQeXVnRmo1Wkg4NUptUVN2YzlhUFJhd2JLeXI5QzNDSUNXbStvbXgzOHFCR3BjS2xydGJIZE4vSVkzL3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM5NTQ3CWZpbGU6QnVpbGRlcnMtQ29zdC1XaW5kb3dzLXg2NC0xLjQuMTAuZXhlCXZlcnNpb246MS40LjEwCkZoZWtYWFo3VjdVMHMzTENORFVFWEtQVjdheUN6bVliYlNWaU9JS1dVbGI4M0gzM2V3cVhTNHFHVVVBSWVUTXlBWktEL0FMbWlVd1dSckM4ZVVUZEFBPT0K"
+    }
+  }
+}
