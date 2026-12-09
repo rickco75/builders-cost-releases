@@ -8,7 +8,11 @@
 | Windows 11 · x64 | macOS · Apple silicon (M-series) |
 | [Windows release notes](https://github.com/rickco75/builders-cost-releases/releases/tag/windows-v1.4.10) · [SHA-256 checksum](https://github.com/rickco75/builders-cost-releases/releases/download/windows-v1.4.10/SHA256SUMS.txt) | [Mac release notes](https://github.com/rickco75/builders-cost-releases/releases/latest) |
 
-### What's new in 1.4.9
+### Updating Builders Cost on Windows
+
+If you have **1.4.9 or earlier**, save your estimate, close Builders Cost, and run the Windows installer above once. Starting with **1.4.10**, the app checks at launch. You can also choose **File → Check for Updates…**. Choose **Update and Restart** to download the new version, or **Later** to keep working.
+
+### Guided tours
 
 - Open **Take a tour** below **Settings** in the sidebar. Choose **New Home** or **Repair / Remodel / Addition**, then follow the sample estimate or jump directly to a topic.
 - Try **What’s new** for a short walkthrough of recent features, including transferring a Quick Calc estimate and finding an exported PDF.
@@ -22,4 +26,4 @@
 
 **Working offline?** Your license is perpetual. After a successful license check, you can work offline for up to 30 days. Reconnect to refresh your access.
 
-> **Windows installation** · Version 1.4.9 is unsigned. Windows may display **Unknown publisher** or a SmartScreen prompt. Some managed work PCs require approval from IT.
+> **Windows installation** · Windows may display **Unknown publisher** or a SmartScreen prompt. Some managed work PCs require approval from IT.
